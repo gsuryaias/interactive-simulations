@@ -1,5 +1,5 @@
 import React, { Suspense, lazy } from 'react';
-import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
+import { HashRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import { BookOpen, Folder, PlayCircle, ArrowLeft, Layers } from 'lucide-react';
 import './index.css';
 
